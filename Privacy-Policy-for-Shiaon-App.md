@@ -91,8 +91,3 @@ If Shiaon later introduces features that **do** collect or process data, we will
 ## 14) Contact Us
 Questions about privacy?  
 **Email:** [contactalphaswirl@gmail.com](mailto:contactalphaswirl@gmail.com)
-
----
-
-## 15) Disclaimer about Announcements
-You are responsible for ensuring announcements are audible. Shiaon cannot be liable for missed alerts. Confirm that **system sounds are on**, volume is sufficient, the **Ring/Silent** switch is set to **Ring**, **Focus/Do Not Disturb** allows notifications, and audio output (speaker/headphones/Bluetooth) is correctly selected.
